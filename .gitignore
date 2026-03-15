@@ -1,0 +1,13 @@
+# Local secrets – never commit
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.eggs/
+
+# Report output (optional; remove if you want to track reports)
+# system_analysis_report.md
